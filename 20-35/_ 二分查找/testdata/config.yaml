@@ -1,0 +1,6 @@
+type: remote_judge
+subType: ybtbas
+target: ybtbas/P456
+time: 10ms
+memory: 128MB
+subtasks: []
