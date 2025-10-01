@@ -1,0 +1,87 @@
+# 忽略 VS Code 工作区配置目录
+.vscode/
+
+# （可选）如果以后生成临时/编译文件，也可以继续追加，例如：
+# *.exe
+# *.obj
+# *.o
+# *.out
+# =============================
+# C/C++ 常见编译产物
+# =============================
+# 目标文件 / 中间文件
+*.o
+*.obj
+*.lo
+*.pch
+*.gch
+*.d
+
+# 静态/动态库
+*.a
+*.la
+*.lo
+*.lib
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# 可执行文件 / 产物
+*.exe
+*.out
+*.app
+*.elf
+*.map
+
+# 编译器/调试器生成的符号 & 临时
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.stackdump
+*.dbg
+*.dSYM/
+
+# 覆盖率 / 分析
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+
+# 构建目录常用命名
+build/
+Build/
+build-*/
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+
+# CMake / Ninja / Make 生成
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+makefile
+build.ninja
+rules.ninja
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# VS / VSCode 其他
+.vs/
+*.code-workspace
+
+# 临时与备份
+*.tmp
+*.temp
+*.log
+*.bak
+*~
+
